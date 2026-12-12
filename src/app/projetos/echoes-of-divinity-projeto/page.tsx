@@ -6,7 +6,7 @@ import SiteFooter from "@/components/site-footer";
 
 export const metadata: Metadata = {
   title: "Echoes of Divinity — Estudo de caso",
-  description: "Vertical slice autoral de um RPG de ação em fantasia oriental, desenvolvido em Godot.",
+  description: "Metroidvania pixel-art nas ruínas de um panteão grego morto, desenvolvido em Godot rumo a uma demo pública na Steam.",
 };
 
 const pilares = [
@@ -16,11 +16,11 @@ const pilares = [
 ];
 
 export default function EchoesOfDivinityPage(){return <div className="portfolio-shell echoes-case"><SiteHeader/><main>
-  <header className="case-hero"><div className="case-landscape"/><div className="case-topline"><Link href="/projetos">← Retornar ao mapa</Link><span>Território 01 · Game design</span></div><div className="case-title"><span className="case-glyph">神</span><p>Echoes<br/>of Divinity</p><h1>O templo<br/>dos <em>ecos.</em></h1></div><div className="case-intro"><p>Uma vertical slice de RPG de ação sobre memória, divindade e as marcas que permanecem depois de cada escolha.</p><span>Godot · Direção autoral · Em desenvolvimento</span></div><a className="case-scroll" href="#visao">Descobrir o projeto ↓</a></header>
+  <header className="case-hero"><div className="case-landscape"/><div className="case-topline"><Link href="/projetos">← Retornar ao mapa</Link><span>Território 01 · Game design</span></div><div className="case-title"><span className="case-glyph">神</span><p>Echoes<br/>of Divinity</p><h1>O templo<br/>dos <em>ecos.</em></h1></div><div className="case-intro"><p>Um metroidvania pixel-art nas ruínas de um panteão grego morto: o Vaso atravessa a Catedral da Ordem carregando Ecos de deuses que já não respondem.</p><span>Godot 4 · Pixel art · Demo Steam em desenvolvimento</span></div><a className="case-scroll" href="#visao">Descobrir o projeto ↓</a></header>
 
   <section id="visao" className="case-statement"><span className="eyebrow">A visão</span><h2>Construir um mundo que não apenas recebe o jogador — <em>mas se lembra dele.</em></h2><div><p>Echoes of Divinity nasceu como uma tentativa de unir combate responsivo, exploração e uma mitologia própria. O jogador assume o papel do Vaso, uma presença capaz de carregar vestígios de forças divinas.</p><p>O objetivo atual não é prometer um mundo infinito. É provar, em uma vertical slice concentrada, que movimento, confronto, atmosfera e narrativa conseguem sustentar a mesma identidade.</p></div></section>
 
-  <section className="case-frame"><div className="case-frame-art case-evidence"><Image src="/evidencias/echoes-jogabilidade.png" alt="Build real de Echoes of Divinity executando a Câmara do Despertar, com personagem, HUD e portal" fill sizes="(max-width: 800px) 100vw, 88vw" /></div><div className="frame-caption"><span>FIG. 01 · BUILD WINDOWS</span><p>Captura local da build executável: Câmara do Despertar com Vaso, HUD de Essência e Vigor, NPC e portal em cena.</p></div><div className="evidence-pair"><div><Image src="/evidencias/echoes-combate.png" alt="Build local de Echoes of Divinity durante validação de controles e combate" fill sizes="(max-width: 800px) 100vw, 44vw" /></div><p><span>FIG. 02 · RUNTIME NATIVO</span>A evidência registra o jogo rodando em Godot, não um mockup ou composição promocional.</p></div></section>
+  <section className="case-frame"><div className="case-frame-art case-evidence"><Image src="/evidencias/echoes-jogabilidade.png" alt="Entrada da Catedral em Echoes of Divinity, com mural, altar dourado e o protagonista" fill sizes="(max-width: 800px) 100vw, 88vw" /></div><div className="frame-caption"><span>FIG. 01 · BUILD WINDOWS</span><p>Entrada da Catedral na build atual: mural dos sacerdotes no nicho de pedra, altar do Eco dourado e o Vaso em escala pequena diante da arquitetura.</p></div><div className="evidence-pair"><div><Image src="/evidencias/echoes-combate.png" alt="Nave das Colunas em Echoes of Divinity, com fonte, galeria e Sentinela" fill sizes="(max-width: 800px) 100vw, 44vw" /></div><p><span>FIG. 02 · RUNTIME NATIVO</span>Nave das Colunas: hub da catedral com galeria superior jogável, fonte e a Sentinela de Mármore guardando o Santuário.</p></div></section>
 
   <section className="case-pilars"><header><span className="eyebrow">Princípios do sistema</span><h2>Três forças sustentam<br/>a experiência.</h2></header><div>{pilares.map(p=><article key={p.numero}><span>{p.numero}</span><h3>{p.titulo}</h3><p>{p.texto}</p></article>)}</div></section>
 
