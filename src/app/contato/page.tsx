@@ -2,6 +2,7 @@ import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 import styles from "./styles.module.css";
+import ContactForm from "./contact-form";
 
 export default function ContatoPage() {
   return <div className={styles.page}><SiteHeader />
@@ -22,13 +23,7 @@ export default function ContatoPage() {
           <dl><div><dt>Disponibilidade</dt><dd>Projetos e colaborações selecionadas</dd></div><div><dt>Fuso horário</dt><dd>Brasília · UTC−3</dd></div><div><dt>Preferência</dt><dd>Briefing objetivo, desafio real e diálogo aberto</dd></div></dl>
         </aside>
 
-        <form className={styles.form} action="/api/contato" method="POST">
-          <div className={styles.formHeading}><span>FORMULÁRIO 01</span><p>Os campos marcados são necessários.</p></div>
-          <div className={styles.row}><label><span>01 · Seu nome *</span><input id="name" name="name" required autoComplete="name" placeholder="Como devo chamar você?" /></label><label><span>02 · Seu e-mail *</span><input id="email" name="email" type="email" required autoComplete="email" placeholder="voce@exemplo.com" /></label></div>
-          <label><span>03 · Assunto *</span><input id="subject" name="subject" required placeholder="Produto, colaboração, oportunidade..." /></label>
-          <label><span>04 · A ideia *</span><textarea id="message" name="message" required placeholder="Contexto, objetivo e o que você espera desta conversa." /></label>
-          <div className={styles.submit}><p>Ao enviar, sua mensagem segue apenas para contato profissional.</p><button type="submit">Enviar mensagem <b>↗</b></button></div>
-        </form>
+        <ContactForm />
       </section>
 
       <section className={styles.protocol}>

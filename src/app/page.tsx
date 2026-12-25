@@ -5,7 +5,7 @@ import SiteFooter from "@/components/site-footer";
 import Reveal from "@/components/reveal";
 
 const projetos = [
-  { indice:"01", titulo:"Echoes of Divinity", tipo:"Game design · Godot · 2026", texto:"Um RPG de ação em fantasia oriental, construído como uma vertical slice autoral de combate, atmosfera e narrativa.", link:"/projetos/echoes-of-divinity-projeto", classe:"project-echoes", imagem:"/evidencias/echoes-jogabilidade.png", alt:"Build de Echoes of Divinity com cenário, personagens e portal" },
+  { indice:"01", titulo:"Echoes of Divinity", tipo:"Game design · Godot · 2026", texto:"Metroidvania pixel-art nas ruínas de um panteão grego morto — pausado na parede da arte, enquanto o foco atual é The Hollow Moon.", link:"/projetos/echoes-of-divinity-projeto", classe:"project-echoes", imagem:"/evidencias/echoes-jogabilidade.png", alt:"Build de Echoes of Divinity com cenário, personagens e portal" },
   { indice:"02", titulo:"Landing Pages", tipo:"Direção de arte · Front-end · 2026", texto:"Cinco experiências digitais premium criadas para transformar identidades de diferentes setores em interfaces memoráveis.", link:"/landing-pages", classe:"project-landings", imagem:"/evidencias/landing-colecao.png", alt:"Coleção de landing pages com a experiência Ímpeto em destaque" },
   { indice:"03", titulo:"Universo de Histórias", tipo:"Produto · Plataforma narrativa · 2026", texto:"Uma plataforma narrativa publicada, com cadastro, autoria, persistência e leitura pública verificados em produção.", link:"/showcases/universo-de-historias", classe:"project-historias", imagem:"/evidencias/universo-home.png", alt:"Página inicial publicada do Universo de Histórias" },
 ];

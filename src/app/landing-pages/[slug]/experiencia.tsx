@@ -60,7 +60,7 @@ export default function Experiencia({ dados }: { dados: Landing }) {
           <label>Seu nome<input required placeholder="Como podemos chamar você?" /></label>
           <label>E-mail ou telefone<input required placeholder="Seu melhor contato" /></label>
           <label>Como podemos ajudar?<textarea required placeholder="Conte brevemente o que você procura" /></label>
-          <button>{enviado ? "Mensagem recebida ✓" : `${dados.acao}  →`}</button>
+          <button>{enviado ? "Demonstração — nada foi enviado" : `${dados.acao}  →`}</button>
         </form>
       </section>
 

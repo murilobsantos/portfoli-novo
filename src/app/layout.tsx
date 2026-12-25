@@ -17,6 +17,15 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: { default: "Murilo Santos — Creative Developer", template: "%s — Murilo Santos" },
   description: "Portfólio de Murilo Santos, desenvolvedor criativo especializado em experiências digitais, interfaces e jogos.",
+  metadataBase: new URL("https://portifoliomurilo.vercel.app"),
+  openGraph: {
+    title: "Murilo Santos — Creative Developer",
+    description: "Portfólio de Murilo Santos: produtos web, plataformas narrativas e mundos interativos.",
+    type: "website",
+    locale: "pt_BR",
+    images: [{ url: "/og-portfolio.jpg", width: 1200, height: 630, alt: "Paisagem jianghu do portfólio de Murilo Santos" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og-portfolio.jpg"] },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
   },
