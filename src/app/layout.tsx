@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://portifoliomurilo.vercel.app"),
   openGraph: {
     title: "Murilo Santos — Creative Developer",
-    description: "Portfólio de Murilo Santos: produtos web, plataformas narrativas e mundos interativos.",
+    description: "Produtos web, jogos e mundos interativos — com o Universo de Histórias, plataforma de leitura em produção, como projeto principal.",
     type: "website",
     locale: "pt_BR",
     images: [{ url: "/og-portfolio.jpg", width: 1200, height: 630, alt: "Paisagem jianghu do portfólio de Murilo Santos" }],
