@@ -324,3 +324,33 @@ html { scroll-behavior:smooth; }
 
 .universe-live{height:620px;position:relative;background:#080b1d;overflow:hidden}.universe-live img{object-fit:cover;object-position:top}.universe-proof-grid{display:grid!important;grid-template-columns:1fr 300px!important;gap:22px;margin-top:75px;padding:0!important;border:0!important;text-transform:none!important}.universe-proof-grid figure>div{position:relative;background:#080b1d;overflow:hidden}.universe-proof-grid figure:first-child>div{aspect-ratio:1.44}.universe-proof-grid figure:last-child>div{aspect-ratio:390/844}.universe-proof-grid img{object-fit:cover;object-position:top}.universe-proof-grid figcaption{font-size:8px;letter-spacing:.14em;text-transform:uppercase;margin-top:12px;color:#58635d}.live-product-link{display:inline-block;color:#14221d;margin-top:45px;padding-bottom:8px;border-bottom:1px solid;text-transform:uppercase;letter-spacing:.15em;font-size:9px}
 @media(max-width:800px){.universe-live{height:360px}.universe-proof-grid{grid-template-columns:1fr!important}.universe-proof-grid figure:last-child{max-width:280px}}
+
+/* Movimento jianghu — linguagem do Space Portfolio traduzida: pincel, tinta, selo, papel */
+@keyframes hero-rise{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes hero-fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes seal-stamp{0%{opacity:0;transform:scale(1.35) rotate(7deg)}60%{opacity:1;transform:scale(.96) rotate(2deg)}100%{opacity:1;transform:scale(1) rotate(3deg)}}
+@keyframes ghost-drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-14px,10px)}}
+@keyframes ink-breathe{0%,100%{opacity:.5}50%{opacity:.85}}
+.portfolio-hero .hero-line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.portfolio-hero .hero-line>span{display:block;animation:hero-rise .95s cubic-bezier(.19,1,.22,1) both}
+.portfolio-hero .hero-line:nth-child(2)>span{animation-delay:.14s}
+.portfolio-hero .hero-kicker{animation:hero-fade .8s ease .25s both}
+.portfolio-hero .hero-chapter{animation:hero-fade .8s ease .4s both}
+.portfolio-hero .hero-lower{animation:hero-fade .9s ease .55s both}
+.portfolio-hero .hero-seal{animation:seal-stamp .6s cubic-bezier(.2,1.4,.4,1) .95s both}
+.hero-ghost{position:absolute;z-index:1;right:2%;top:8%;font-family:serif;font-size:clamp(120px,22vw,320px);line-height:1;color:#f1ede30d;pointer-events:none;animation:ghost-drift 26s ease-in-out infinite;user-select:none}
+.portfolio-hero .hero-chapter i{animation:ink-breathe 5s ease-in-out infinite}
+html.reveal-ready [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .85s ease,transform .85s cubic-bezier(.19,1,.22,1)}
+html.reveal-ready [data-reveal].is-visible{opacity:1;transform:none}
+.site-header nav a:not(.site-contact){position:relative;padding-bottom:4px}
+.site-header nav a:not(.site-contact):after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--signal);transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.19,1,.22,1)}
+.site-header nav a:not(.site-contact):hover:after,.site-header nav a.is-active:after{transform:scaleX(1);transform-origin:left}
+.site-header nav a.is-active{color:var(--signal)}
+.hero-lower a,.about-preview a{transition:color .3s,border-color .3s}
+.hero-lower a:hover,.about-preview a:hover{color:var(--signal);border-color:var(--signal)}
+.project-row{transition:background .4s}
+.project-row:hover{background:#00000006}
+@media(prefers-reduced-motion:reduce){
+  .portfolio-hero .hero-line>span,.portfolio-hero .hero-kicker,.portfolio-hero .hero-chapter,.portfolio-hero .hero-lower,.portfolio-hero .hero-seal,.hero-ghost,.portfolio-hero .hero-chapter i,.jianghu-landscape{animation:none}
+  html.reveal-ready [data-reveal]{opacity:1;transform:none;transition:none}
+}
