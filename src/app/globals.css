@@ -354,3 +354,12 @@ html.reveal-ready [data-reveal].is-visible{opacity:1;transform:none}
   .portfolio-hero .hero-line>span,.portfolio-hero .hero-kicker,.portfolio-hero .hero-chapter,.portfolio-hero .hero-lower,.portfolio-hero .hero-seal,.hero-ghost,.portfolio-hero .hero-chapter i,.jianghu-landscape{animation:none}
   html.reveal-ready [data-reveal]{opacity:1;transform:none;transition:none}
 }
+
+/* Projeto principal na home — Universo de Histórias */
+.project-row.project-principal{padding:44px 0;background:linear-gradient(90deg,#10251f0d,transparent 65%)}
+.project-principal .project-visual{height:360px}
+.project-principal .project-copy small{color:var(--signal)}
+.project-principal .project-copy h3{font-size:clamp(40px,5.2vw,74px)}
+.project-principal .project-copy p{font-size:15px;max-width:600px}
+.project-seal{position:absolute;z-index:2;left:18px;bottom:18px;font-style:normal;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#eee9dc;background:#10251fd9;border:1px solid #d8bd7866;padding:8px 12px}
+@media(max-width:800px){.project-row.project-principal{padding:34px 0}.project-principal .project-visual{height:260px}}

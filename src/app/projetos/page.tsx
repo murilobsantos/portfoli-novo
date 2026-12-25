@@ -5,7 +5,7 @@ import SiteFooter from "@/components/site-footer";
 const territorios = [
   { capitulo:"I", ideograma:"神", titulo:"Echoes of Divinity", subtitulo:"O templo dos ecos", descricao:"Uma vertical slice de RPG em Godot sobre memória, divindade e um mundo que responde às marcas do jogador.", papel:"Direção · Game design · Desenvolvimento", estado:"Vertical slice em evolução", href:"/projetos/echoes-of-divinity-projeto", classe:"territorio-echoes" },
   { capitulo:"II", ideograma:"界", titulo:"Cinco Mundos", subtitulo:"Coleção de landing pages", descricao:"Cinco setores interpretados como universos próprios — academia, clínica, advocacia, gastronomia e imóveis.", papel:"Direção de arte · UX/UI · Front-end", estado:"Experiência completa", href:"/landing-pages", classe:"territorio-landings" },
-  { capitulo:"III", ideograma:"書", titulo:"Universo de Histórias", subtitulo:"O arquivo vivo", descricao:"Plataforma narrativa publicada, com biblioteca, autenticação, autoria e persistência verificadas em uma jornada pública completa.", papel:"Produto · Front-end · Backend persistente", estado:"Produto funcional · aguardando usuários", href:"/showcases/universo-de-historias", classe:"territorio-historias" },
+  { capitulo:"III", ideograma:"書", titulo:"Universo de Histórias", subtitulo:"O arquivo vivo", descricao:"Meu projeto principal: eu relancei a plataforma depois do login quebrado, semeei 4 histórias de IA rotuladas com cadência semanal e hoje meço os primeiros leitores reais com analytics próprio anônimo.", papel:"Produto · Front-end · Backend persistente", estado:"Em produção · catálogo semanal", href:"/showcases/universo-de-historias", classe:"territorio-historias" },
 ];
 
 const estudos = [
